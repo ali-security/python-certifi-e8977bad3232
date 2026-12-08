@@ -13,6 +13,9 @@ DISTRUSTED_ROOTS = {
         "E-Tugra Global Root CA RSA v3",
     "873f4685fa7f563625252e6d36bcd7f16fc24951f264e47e1b954f4908cdca13":
         "E-Tugra Global Root CA ECC v3",
+    # Distrusted by Mozilla (CVE-2024-39689).
+    "9a296a5182d1d451a2e37f439b74daafa267523329f90f9a0d2007c334e23c9a":
+        "GLOBALTRUST 2020",
 }
 
 
