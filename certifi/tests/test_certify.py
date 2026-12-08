@@ -16,6 +16,9 @@ DISTRUSTED_ROOTS = {
     # Distrusted by Mozilla (CVE-2024-39689).
     "9a296a5182d1d451a2e37f439b74daafa267523329f90f9a0d2007c334e23c9a":
         "GLOBALTRUST 2020",
+    # Removed from the bundle (CVE-2026-144304).
+    "86a1ecba089c4a8d3bbe2734c612ba341d813e043cf9e8a862cd5c57a36bbe6b":
+        "emSign ECC Root CA - G3",
 }
 
 
